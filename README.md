@@ -36,5 +36,5 @@ Functional Programming
 
 [![My Skills](https://skillicons.dev/icons?i=java,spring,maven,hibernate,js,nodejs,html,css,bootstrap,react,mysql,postgres,mongodb,aws,heroku,docker,idea,vscode,eclipse,bash,git,github&perline=10)](https://skillicons.dev)
 
-![Robeil's github stats](https://github-readme-stats.vercel.app/api?username=Robeil&show_icons=true&theme=gruvbox&bg_color=30,e96443,904e95&title_color=49198a&text_color=e1d8ed&hide=issues)
+<!-- ![Robeil's github stats](https://github-readme-stats.vercel.app/api?username=Robeil&show_icons=true&theme=gruvbox&bg_color=30,e96443,904e95&title_color=49198a&text_color=e1d8ed&hide=issues) -->
 
